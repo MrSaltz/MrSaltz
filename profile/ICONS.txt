@@ -1,0 +1,3 @@
+Technology icons: Simple Icons (CC0), https://simpleicons.org/ . Assembly: custom generic CPU pictogram.
+PowerShell icon: Devicon, MIT license; see DEVICON-LICENSE.txt.
+C# icon: Devicon, MIT license; see DEVICON-LICENSE.txt.
